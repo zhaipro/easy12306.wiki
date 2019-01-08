@@ -30,4 +30,6 @@
 Epoch 30/30
 [=] - ... - loss: 8.0525e-06 - acc: 1.0000 - val_loss: 0.0211 - val_acc: 0.9937
 ```
-让学习后的卷积神经网络识别整体`data.npy`。嗯，在此就不公开这让我觉得很开心的结果了。
+让学习后的卷积神经网络识别前所未见的文字`texts.npy`。嗯，在此就不公开这让我觉得很开心的结果了。
+
+数据的下载地址：https://pan.baidu.com/s/1OsBIBM4rl8EnpZt7VYiD9g
