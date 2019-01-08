@@ -1,13 +1,33 @@
-### 借用百度提供的中文识别功能
+### 中文识别
 
-百度文档中心：https://ai.baidu.com/docs#/OCR-API/e1bd77f3
+#### 第一步，提取文字部分
 
 切割验证码中的的文字部分，并灰度图后，将其保存到`data.npy`中。
 ```
-~$ python -c "import numpy as np;print(np.load('data.npy').shape)"
+~$ ll -h data.npy
+... 21M ... data.npy
+~$ python3 -c "import numpy as np;print(np.load('data.npy').shape)"
 (20133, 19, 57)
 ```
 
-把出现次数多的名词排到前面，人工估计一共就只有80种名词。假设对单个文字图片的
+#### 第二步，借用百度提供的光学字符识别功能
 
-未完待续...
+百度文档中心：https://ai.baidu.com/docs#/OCR-API/e1bd77f3
+
+查看百度识别的结果，人工估计，识别的正确率并不高，因此把出现次数多的名词排到前面，人工估计，一共就只有80种名词（后面还有两千多中不对的）。假设如果对单个文字图片的识别结果就在这80种内就算是识别正确，将正确的数据存到`texts.npz`中。
+```
+~$ ll -h texts.npz
+... 12M ... texts.npz
+~$ python3 -c "import numpy as np;t=np.load('texts.npz');print(t['texts'].shape);print(t['labels'].shape)"
+(11164, 19, 57)
+(11164,)
+```
+
+#### 第三步，深度学习
+
+让卷积神经网络从`texts.npz`中学习，其最后一步如下：
+```
+Epoch 30/30
+[=] - 14s 1ms/step - loss: 8.0525e-06 - acc: 1.0000 - val_loss: 0.0211 - val_acc: 0.9937
+```
+让学习后的卷积神经网络识别整体`data.npy`。嗯，在此就不公开这让我觉得很开心的结果了。
