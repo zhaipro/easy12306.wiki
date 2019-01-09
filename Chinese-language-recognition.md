@@ -32,4 +32,7 @@ Epoch 30/30
 ```
 让学习后的卷积神经网络识别前所未见的文字`texts.npy`。嗯，在此就不公开这让我觉得很开心的结果了。
 
-数据的下载地址：https://pan.baidu.com/s/1OsBIBM4rl8EnpZt7VYiD9g
+数据的下载地址：
+
+1. https://drive.google.com/drive/folders/1GDCQyaHr36c7y1H-19pOKjc_EdAI1wn0
+1. https://pan.baidu.com/s/1OsBIBM4rl8EnpZt7VYiD9g
