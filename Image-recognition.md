@@ -9,7 +9,7 @@
 ~$ ll -h images.npz
 ... 148M ... images.npz
 ~$ python -c "import numpy as np;t=np.load('images.npz');print(t['images'].shape);print(t['labels'].shape)"
-(11794, 66, 66)
+(11794, 66, 66, 3)
 (11794,)
 ```
 
