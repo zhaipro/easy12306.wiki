@@ -10,3 +10,9 @@ Welcome to the easy12306 wiki!
 1. 让图片分类器反过来教我的文字识别器，看，这张噪声满满的文字图表示的一定就是这以下八种图片中的某一种。
 
 A教B来，B教A，AB二者很愉快…
+
+### 中文识别在测试集上的效果
+
+![texts](https://user-images.githubusercontent.com/8620842/51301072-e4db2980-1a68-11e9-9981-921973fc19d1.png)
+
+它把路灯当成漏斗了…
