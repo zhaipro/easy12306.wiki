@@ -16,3 +16,20 @@ A教B来，B教A，AB二者很愉快…
 ![texts](https://user-images.githubusercontent.com/8620842/51301072-e4db2980-1a68-11e9-9981-921973fc19d1.png)
 
 它把路灯当成漏斗了…
+
+### 如何？
+
+![2](https://user-images.githubusercontent.com/8620842/51320752-d6f2cc00-1a9b-11e9-9d2d-7d1e25ddadc5.jpg)
+
+```
+~$ python3 main.py 2.jpg
+41      # 要找的东西是41
+0 0 41  # 第一行第一列就是41
+0 1 39
+0 2 73
+0 3 73
+1 0 33
+1 1 41
+1 2 31  # 最后的这两个是同一种东西
+1 3 31
+```
