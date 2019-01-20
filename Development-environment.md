@@ -1,0 +1,10 @@
+### 我的开发环境
+
+1. 本机是2010年买来的笔记本，别看如此，它依旧觉得我的打字速度非常慢（好吧，我承认买不起新的）
+1. 常规运行环境是国内某云端
+1. 深度学习的运行环境是谷歌提供的`Colab`。[Google Colab Free GPU Tutorial](https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d)
+
+决不会关的一些网页：
+
+1. https://keras.io/zh/
+1. https://keras.io/zh/getting-started/faq/
