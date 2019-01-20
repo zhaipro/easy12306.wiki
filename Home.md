@@ -36,6 +36,8 @@ A教B来，B教A，AB二者很愉快…
 1 3 31
 ```
 
+具体的编号：https://gist.github.com/zhaipro/97d46ff244f66d17961a5f1ef17b6d8f
+
 ### 尚未认证的思路
 
 关于文字识别的一些思路如下：
