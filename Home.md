@@ -39,7 +39,7 @@ A教B来，B教A，AB二者很愉快…
 
 具体的编号：https://gist.github.com/zhaipro/97d46ff244f66d17961a5f1ef17b6d8f
 
-识别前所未见得图片
+识别前所未见的图片
 
 ![8](https://user-images.githubusercontent.com/8620842/51799645-a01c7300-225e-11e9-8214-296773112484.jpg)
 
