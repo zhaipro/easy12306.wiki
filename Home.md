@@ -62,6 +62,7 @@ Welcome to the easy12306 wiki!
 ### 其余的兴趣
 
 1. [Keras官方博客](https://blog.keras.io/)中提到的REST API
+1. [mtobeiyf/keras-flask-deploy-webapp](https://github.com/mtobeiyf/keras-flask-deploy-webapp)
 
 ### 灵感来源
 
