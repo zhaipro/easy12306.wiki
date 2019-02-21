@@ -10,8 +10,6 @@ Welcome to the easy12306 wiki!
 1. 让图片分类器反过来教我的文字识别器，看，这张噪声满满的文字图表示的一定就是这以下八种图片中的某一种。
 1. 让统计学专家来教我的卷积神经网络识别图片，从而可以面对前所未见的图片。
 
-A教B来，B教A，AB二者很愉快…
-
 ### 中文识别在测试集上的效果
 
 ![texts](https://user-images.githubusercontent.com/8620842/51301072-e4db2980-1a68-11e9-9981-921973fc19d1.png)
@@ -25,19 +23,18 @@ A教B来，B教A，AB二者很愉快…
 ![2](https://user-images.githubusercontent.com/8620842/51320752-d6f2cc00-1a9b-11e9-9d2d-7d1e25ddadc5.jpg)
 
 ```
-~$ python3 main.py 2.jpg
-41      # 要找的东西是41
-0 0 41  # 第一行第一列就是41
-0 1 39
-0 2 73  # 上一节有提到，73就是蒸笼
-0 3 73
-1 0 33
-1 1 41
-1 2 31  # 最后的这两个是同一种东西
-1 3 31
+~$ python3 main.py 2.jpg 2> /dev/null
+电子秤
+风铃        # 要找的是以上两样东西
+0 0 电子秤  # 第一行第一列就是电子秤
+0 1 绿豆
+0 2 蒸笼
+0 3 蒸笼
+1 0 风铃
+1 1 电子秤
+1 2 网球拍
+1 3 网球拍
 ```
-
-具体的编号：https://gist.github.com/zhaipro/97d46ff244f66d17961a5f1ef17b6d8f
 
 识别前所未见的图片
 
@@ -48,6 +45,8 @@ A教B来，B教A，AB二者很愉快…
 [0.8991613]  # 可信度
 [0]          # 0 表示的就是打字机
 ```
+
+具体的编号：https://gist.github.com/zhaipro/97d46ff244f66d17961a5f1ef17b6d8f
 
 ### 尚未认证的思路
 
@@ -63,3 +62,9 @@ A教B来，B教A，AB二者很愉快…
 ### 其余的兴趣
 
 1. [Keras官方博客](https://blog.keras.io/)中提到的REST API
+
+### 灵感来源
+
+1. [相似图片搜索的原理](http://www.ruanyifeng.com/blog/2011/07/principle_of_similar_image_search.html)
+1. [JohannesBuchner/imagehash](https://github.com/JohannesBuchner/imagehash)
+1. [jhfjhfj1/autokeras](https://github.com/jhfjhfj1/autokeras)
