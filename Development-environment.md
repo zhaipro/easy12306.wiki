@@ -4,6 +4,7 @@
 1. 常规运行环境是国内某云端
 1. 深度学习的运行环境是谷歌提供的`Colab`。[Google Colab Free GPU Tutorial](https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d)
 1. [我的共享文件夹](https://drive.google.com/drive/folders/1GDCQyaHr36c7y1H-19pOKjc_EdAI1wn0)，我搞的很乱
+1. 借用kaggle提供的训练环境：https://www.kaggle.com/zhaipro/12306-dataset
 
 决不会关的一些网页：
 
