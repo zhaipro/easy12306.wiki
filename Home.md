@@ -46,7 +46,7 @@ Welcome to the easy12306 wiki!
 [0]          # 0 表示的就是打字机
 ```
 
-具体的编号：https://gist.github.com/zhaipro/97d46ff244f66d17961a5f1ef17b6d8f
+具体的编号：[texts.txt](https://gist.github.com/zhaipro/97d46ff244f66d17961a5f1ef17b6d8f)
 
 ### 尚未认证的思路
 
