@@ -63,7 +63,7 @@ Welcome to the easy12306 wiki!
 1. [Keras官方博客](https://blog.keras.io/)中提到的REST API
 1. [mtobeiyf/keras-flask-deploy-webapp](https://github.com/mtobeiyf/keras-flask-deploy-webapp)
 
-### 灵感来源
+### 灵感的来源
 
 1. [相似图片搜索的原理](http://www.ruanyifeng.com/blog/2011/07/principle_of_similar_image_search.html)
 1. [JohannesBuchner/imagehash](https://github.com/JohannesBuchner/imagehash)
