@@ -21,3 +21,21 @@
 ~$ python3 -c "import numpy as np;print(np.load('data.npy').shape)"
 (20133, 19, 57)
 ```
+
+2. 百度字符识别：`texts.npz`
+```
+~$ ll -h texts.npz
+... 12M ... texts.npz
+~$ python3 -c "import numpy as np;t=np.load('texts.npz');print(t['texts'].shape);print(t['labels'].shape)"
+(11164, 19, 57)
+(11164,)
+```
+
+3. 统计学专家提供的训练集
+```
+~$ ll -h captcha.npz
+... 149M ... captcha.npz
+~$ python -c "import numpy as np;t=np.load('captcha.npz');print(t['images'].shape);print(t['labels'].shape)"
+(11280, 67, 67, 3)
+(11280, 80)
+```
