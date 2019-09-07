@@ -11,3 +11,13 @@
 1. https://keras.io/zh/
 1. https://keras.io/zh/getting-started/faq/
 1. http://www.ituring.com.cn/book/2599
+
+### 数据集
+
+1. 文字部分：`data.npy`
+```
+~$ ll -h data.npy
+... 21M ... data.npy
+~$ python3 -c "import numpy as np;print(np.load('data.npy').shape)"
+(20133, 19, 57)
+```
