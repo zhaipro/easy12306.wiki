@@ -14,15 +14,7 @@
 
 ### 数据集
 
-1. 文字部分：`data.npy`
-```
-~$ ll -h data.npy
-... 21M ... data.npy
-~$ python3 -c "import numpy as np;print(np.load('data.npy').shape)"
-(20133, 19, 57)
-```
-
-2. 百度字符识别：`texts.npz`
+1. 百度字符识别：`texts.npz`
 ```
 ~$ ll -h texts.npz
 ... 12M ... texts.npz
@@ -31,11 +23,20 @@
 (11164,)
 ```
 
-3. 统计学专家提供的训练集
+2. 相似图搜索：`captcha.npz`
 ```
 ~$ ll -h captcha.npz
 ... 149M ... captcha.npz
 ~$ python -c "import numpy as np;t=np.load('captcha.npz');print(t['images'].shape);print(t['labels'].shape)"
 (11280, 67, 67, 3)
 (11280, 80)
+```
+
+3. 有噪声的文字图：`texts.v2.npz`
+```
+~$ ll -h texts.v2.npz
+... 12M ... texts.npz
+~$ python3 -c "import numpy as np;t=np.load('texts.v2.npz');print(t['texts'].shape);print(t['labels'].shape)"
+(10015, 19, 57)
+(10015, 80)
 ```
