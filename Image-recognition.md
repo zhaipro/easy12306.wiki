@@ -46,3 +46,16 @@
 
 1. https://pan.baidu.com/s/1OsBIBM4rl8EnpZt7VYiD9g
 1. https://drive.google.com/drive/folders/1GDCQyaHr36c7y1H-19pOKjc_EdAI1wn0
+
+### 各种相似图搜索算法
+
+根据[训练集](https://www.kaggle.com/libowei/12306-captcha-image)来验证各相似图搜索算法在此领域的能力。
+
+1. `avhash` 错了8次，将整体压缩到6069个哈希值
+1. `phash` ~ 0次，~ 6234个
+1. `phash_simple` ~ n次，6533个。看来不能图简单呀
+1. `dhash` ~ 0次，~ 7120个
+1. `dhash_vertical` ~ 0次，~ 7244个
+1. `whash` 留给大家的作业…
+
+错的意思是指把两个不同类型的图片压缩到同一个哈希值。
