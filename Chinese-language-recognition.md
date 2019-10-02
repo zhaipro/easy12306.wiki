@@ -6,7 +6,7 @@
 ```
 ~$ ll -h data.npy
 ... 21M ... data.npy
-~$ python3 -c "import numpy as np;print(np.load('data.npy').shape)"
+~$ python3 -c "~;print(np.load('data.npy').shape)"
 (20133, 19, 57)
 ```
 
@@ -18,7 +18,7 @@
 ```
 ~$ ll -h texts.npz
 ... 12M ... texts.npz
-~$ python3 -c "import numpy as np;t=np.load('texts.npz');print(t['texts'].shape);print(t['labels'].shape)"
+~$ python3 -c "~;t=np.load('texts.npz');print(t['texts'].shape);print(t['labels'].shape)"
 (11164, 19, 57)
 (11164,)
 ```
