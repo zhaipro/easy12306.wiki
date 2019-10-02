@@ -29,6 +29,7 @@
 让卷积神经网络从`texts.npz`中学习，前30步如下：
 
 ![loss](https://user-images.githubusercontent.com/8620842/66031324-bc7f5680-e535-11e9-8eef-776651225598.jpg)
+![acc](https://user-images.githubusercontent.com/8620842/66032871-c9517980-e538-11e9-8e21-d0b8694821d9.jpg)
 
 让学习后的卷积神经网络识别前所未见的文字`texts.npy`。嗯，在此就不公开这让我觉得很开心的结果了。
 
