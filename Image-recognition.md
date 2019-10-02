@@ -18,7 +18,7 @@
 ```
 ~$ ll -h captcha.npz
 ... 149M ... captcha.npz
-~$ python -c "import numpy as np;t=np.load('captcha.npz');print(t['images'].shape);print(t['labels'].shape)"
+~$ python -c "~;print(t['images'].shape);print(t['labels'].shape)"
 (11280, 67, 67, 3)
 (11280, 80)
 ```
@@ -31,7 +31,7 @@
 ```
 ~$ ll -h captcha.test.npz
 ... 148M ... captcha.test.npz
-~$ python -c "import numpy as np;t=np.load('captcha.test.npz');print(t['images'].shape);print(t['labels'].shape)"
+~$ python -c "~;print(t['images'].shape);print(t['labels'].shape)"
 (11794, 66, 66, 3)
 (11794,)
 ```
