@@ -36,7 +36,7 @@
 ```
 ~$ ll -h texts.v2.npz
 ... 12M ... texts.npz
-~$ python3 -c "import numpy as np;t=np.load('texts.v2.npz');print(t['texts'].shape);print(t['labels'].shape)"
+~$ python3 -c "~;print(t['texts'].shape);print(t['labels'].shape)"
 (10015, 19, 57)
 (10015, 80)
 ```
