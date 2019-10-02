@@ -18,7 +18,7 @@
 ```
 ~$ ll -h texts.npz
 ... 12M ... texts.npz
-~$ python3 -c "import numpy as np;t=np.load('texts.npz');print(t['texts'].shape);print(t['labels'].shape)"
+~$ python3 -c "~;print(t['texts'].shape);print(t['labels'].shape)"
 (11164, 19, 57)
 (11164,)
 ```
@@ -27,7 +27,7 @@
 ```
 ~$ ll -h captcha.npz
 ... 149M ... captcha.npz
-~$ python -c "import numpy as np;t=np.load('captcha.npz');print(t['images'].shape);print(t['labels'].shape)"
+~$ python -c "~;print(t['images'].shape);print(t['labels'].shape)"
 (11280, 67, 67, 3)
 (11280, 80)
 ```
